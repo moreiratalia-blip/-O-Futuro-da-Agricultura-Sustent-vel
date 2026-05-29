@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo | Tecnologia e Sustentabilidade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Agro<span>Futuro</span></a>
+            <nav class="nav-menu">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Tecnologias</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#contato" class="btn-nav">Contato</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content scroll-reveal">
+            <h1>O Futuro da Agricultura é <span>Sustentável</span></h1>
+            <p>Unindo tecnologia de ponta, preservação ambiental e alta produtividade para alimentar as próximas gerações.</p>
+            <a href="#sobre" class="btn-primary">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-text scroll-reveal">
+                <span class="subtitle">Quem Somos</span>
+                <h2>Inovação que brota da terra</h2>
+                <p>A agricultura moderna exige um equilíbrio delicado entre eficiência e respeito à natureza. Nós impulsionamos o setor agrícola através de práticas inteligentes que otimizam recursos, reduzem impactos ambientais e aumentam a segurança alimentar.</p>
+                <p>Do pequeno produtor às grandes plantações, a tecnologia se tornou a ferramenta mais fértil para colher um amanhã melhor.</p>
+            </div>
+            <div class="about-image scroll-reveal">
+                <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=800" alt="Trator moderno em campo verdejante ao pôr do sol">
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Nossos Pilares</span>
+                <h2>Soluções para o Campo</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="card scroll-reveal">
+                    <div class="card-icon"><i data-lucide="sprout"></i></div>
+                    <h3>Plantio Inteligente</h3>
+                    <p>Análise de solo em tempo real e maquinário autônomo para inserção precisa de sementes e insumos.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon"><i data-lucide="droplet"></i></div>
+                    <h3>Irrigação</h3>
+                    <p>Sistemas automatizados de gotejamento que economizam água direcionando a umidade exata à raiz.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon"><i data-lucide="leaf"></i></div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Práticas integradas de manejo biológico para preservar a biodiversidade e a saúde do ecossistema.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon"><i data-lucide="cpu"></i></div>
+                    <h3>Tecnologia no Campo</h3>
+                    <p>Monitoramento via satélite, drones de alta precisão e inteligência artificial prevendo safras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Visual do Campo</span>
+                <h2>Nossa Galeria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&q=80&w=600" alt="Plantação verdejante controlada">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=600" alt="Pequenos brotos agrícolas">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=600" alt="Drone sobrevoando lavoura">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1535463731090-e34f4b5098c5?auto=format&fit=crop&q=80&w=600" alt="Trator colhendo trigo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats section-padding">
+        <div class="container stats-grid">
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="45">0</div>
+                <p>Econ. de Água (%)</p>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="120">0</div>
+                <p>Hectares Monitorados (Mil)</p>
+            </div>
+            <div class="stat-item scroll-reveal">
+                <div class="stat-number" data-target="98">0</div>
+                <p>Satisfação de Produtores (%)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact section-padding">
+        <div class="container contact-box scroll-reveal">
+            <div class="section-header">
+                <span class="subtitle">Fale Conosco</span>
+                <h2>Transforme sua Produção</h2>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail Comercial</label>
+                    <input type="email" id="email" required placeholder="seu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" rows="5" required placeholder="Como podemos ajudar sua lavoura?"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                <div id="formFeedback" class="form-feedback"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">Agro<span>Futuro</span></a>
+                <p>Cultivando inovação tecnológica e sustentabilidade no campo de ponta a ponta.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Tecnologias</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p>contato@agrofuturo.com.br</p>
+                <p>+55 (11) 99999-8888</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AgroFuturo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
